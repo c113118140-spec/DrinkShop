@@ -4,7 +4,7 @@
 
 ## 操作影片
 
-（影片連結補上後放在這裡）
+https://youtu.be/fQxGci5iCC0
 
 ## 執行畫面
 
