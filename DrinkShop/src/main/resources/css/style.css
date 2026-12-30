@@ -1,0 +1,145 @@
+/* 小巫手搖飲點餐系統的樣式 */
+
+.root {
+    -fx-font-family: "Microsoft JhengHei", "Noto Sans TC", "Noto Sans CJK TC", sans-serif;
+    -fx-font-size: 14px;
+    -fx-background-color: #fff8ef;
+}
+
+.header {
+    -fx-background-color: #ffedd5;
+    -fx-border-color: #f2c894;
+    -fx-border-width: 0 0 2 0;
+}
+
+.shop-title {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #7c3f16;
+}
+
+.shop-subtitle {
+    -fx-font-size: 13px;
+    -fx-text-fill: #9a6a44;
+}
+
+.promo {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+    -fx-background-color: #e0651f;
+    -fx-background-radius: 14;
+    -fx-padding: 6 14 6 14;
+}
+
+.menu-scroll {
+    -fx-background-color: transparent;
+}
+
+.menu-scroll > .viewport {
+    -fx-background-color: transparent;
+}
+
+.drink-card {
+    -fx-background-color: white;
+    -fx-background-radius: 14;
+    -fx-border-color: #f0d9bd;
+    -fx-border-radius: 14;
+    -fx-cursor: hand;
+}
+
+.drink-card:hover {
+    -fx-border-color: #e0651f;
+    -fx-effect: dropshadow(gaussian, rgba(224, 101, 31, 0.25), 10, 0, 0, 2);
+}
+
+.drink-name {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #4a2c14;
+}
+
+.drink-intro {
+    -fx-font-size: 12px;
+    -fx-text-fill: #9a6a44;
+}
+
+.drink-price {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #e0651f;
+}
+
+.choose-button {
+    -fx-background-color: #fff1e0;
+    -fx-text-fill: #b34d12;
+    -fx-background-radius: 10;
+    -fx-padding: 5 18 5 18;
+    -fx-cursor: hand;
+}
+
+.choose-button:hover {
+    -fx-background-color: #ffd9ae;
+}
+
+.order-panel {
+    -fx-background-color: #fffdf8;
+    -fx-border-color: #f0d9bd;
+    -fx-border-width: 0 0 0 2;
+}
+
+.selected-drink {
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #7c3f16;
+}
+
+.section-title {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #7c3f16;
+}
+
+.add-button {
+    -fx-background-color: #e0651f;
+    -fx-text-fill: white;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10;
+    -fx-padding: 9 0 9 0;
+    -fx-cursor: hand;
+}
+
+.add-button:hover {
+    -fx-background-color: #c95516;
+}
+
+.checkout-button {
+    -fx-background-color: #2e7d4f;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10;
+    -fx-padding: 6 20 6 20;
+    -fx-cursor: hand;
+}
+
+.checkout-button:hover {
+    -fx-background-color: #256b42;
+}
+
+.total {
+    -fx-font-size: 19px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #b34d12;
+}
+
+.message {
+    -fx-text-fill: #c62828;
+    -fx-font-size: 13px;
+}
+
+.list-view {
+    -fx-background-radius: 10;
+    -fx-border-color: #f0d9bd;
+    -fx-border-radius: 10;
+}
